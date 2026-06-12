@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ananda Honda Service Jigani – Save Contacts</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#f1f3f6;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding-bottom:40px}
+.header{width:100%;background:#111;padding:22px 20px 18px;text-align:center;position:relative}
+.header::after{content:'';display:block;height:4px;background:#e8001d;position:absolute;bottom:0;left:0;right:0}
+.brand{font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:700;color:#fff}
+.brand em{color:#e8001d;font-style:normal}
+.branch{font-size:11px;color:#999;letter-spacing:.14em;text-transform:uppercase;margin-top:3px}
+.purpose{max-width:480px;width:calc(100% - 32px);margin:20px auto 6px;background:#fff;border-radius:14px;padding:18px 20px;border-left:4px solid #e8001d;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.purpose-title{font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:700;color:#111;margin-bottom:6px;display:flex;align-items:center;gap:7px}
+.purpose-body{font-size:13px;color:#555;line-height:1.65}
+.purpose-body strong{color:#111}
+.steps{max-width:480px;width:calc(100% - 32px);margin:10px auto 4px;display:flex;gap:8px}
+.step{flex:1;background:#fff;border-radius:12px;padding:12px 10px;text-align:center;box-shadow:0 1px 6px rgba(0,0,0,.05)}
+.step-num{width:26px;height:26px;background:#e8001d;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;margin:0 auto 6px}
+.step-text{font-size:11px;color:#555;line-height:1.4}
+.section-label{max-width:480px;width:calc(100% - 32px);margin:18px auto 10px;font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#888}
+.contact-card{max-width:480px;width:calc(100% - 32px);margin:0 auto 12px;background:#fff;border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:12px}
+.card-top{display:flex;align-items:center;gap:14px}
+.avatar{width:50px;height:50px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;flex-shrink:0}
+.avatar .lv{font-size:20px;line-height:1;font-weight:700}
+.info{flex:1;min-width:0}
+.c-name{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;color:#111}
+.c-role{font-size:12px;color:#888;margin-top:2px;font-weight:500}
+.c-level{display:inline-block;margin-top:5px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:2px 9px;border-radius:20px;color:#fff}
+.contact-details{background:#f8f9fb;border-radius:10px;padding:10px 14px;display:flex;flex-direction:column;gap:6px}
+.detail-row{display:flex;align-items:center;gap:10px;font-size:13px;color:#333}
+.detail-row .icon{font-size:14px;width:20px;text-align:center}
+.detail-row a{color:#333;text-decoration:none}
+.btn-save{width:100%;padding:13px;border:none;border-radius:11px;font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:700;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;transition:opacity .2s}
+.btn-save:hover{opacity:.88}
+.btn-save svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.2}
+.footer-note{max-width:480px;width:calc(100% - 32px);margin:16px auto 0;font-size:11.5px;color:#999;text-align:center;line-height:1.6}</style>
+</head>
+<body>
+<div class="header">
+  <div class="brand">Ananda <em>Honda</em> Service</div>
+  <div class="branch">Jigani, Bengaluru</div>
+</div>
+<div class="purpose">
+  <div class="purpose-title"><span>📋</span> What is this page?</div>
+  <div class="purpose-body">This page contains our <strong>Customer Support Escalation contacts</strong>. Tap <strong>"Save Contact"</strong> on each card — your phone will ask to save it directly to your contacts.</div>
+</div>
+<div class="steps">
+  <div class="step"><div class="step-num">1</div><div class="step-text">Tap <b>Save Contact</b> below</div></div>
+  <div class="step"><div class="step-num">2</div><div class="step-text">Phone asks to add contact</div></div>
+  <div class="step"><div class="step-num">3</div><div class="step-text">Tap <b>Save</b> to confirm</div></div>
+</div>
+<div class="section-label">Escalation Contacts</div>
+<div class="contact-card">
+  <div class="card-top">
+    <div class="avatar" style="background:#b91c1c"><span class="lv">1</span><span>Level</span></div>
+    <div class="info"><div class="c-name">Ravi Kumar</div><div class="c-role">Service Manager</div><span class="c-level" style="background:#b91c1c">Level 1 – First Contact</span></div>
+  </div>
+  <div class="contact-details">
+    <div class="detail-row"><span class="icon">📞</span><a href="tel:9513377253">9513377253</a></div>
+    <div class="detail-row"><span class="icon">✉️</span><a href="mailto:servicejigani@anandahonda.com">servicejigani@anandahonda.com</a></div>
+  </div>
+  <button class="btn-save" style="background:#b91c1c" onclick="saveContact('BEGIN:VCARD\nVERSION:3.0\nFN:Ravi Kumar\nN:;Ravi Kumar;;;\nTITLE:Service Manager\nORG:Ananda Honda Service Jigani\nTEL;TYPE=CELL:9513377253\nEMAIL:servicejigani@anandahonda.com\nNOTE:Level 1 - First Escalation Contact\nEND:VCARD','Ravi Kumar')">
+    <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+    Save Contact – Ravi Kumar
+  </button>
+</div>
+<div class="contact-card">
+  <div class="card-top">
+    <div class="avatar" style="background:#b45309"><span class="lv">2</span><span>Level</span></div>
+    <div class="info"><div class="c-name">Kavitha</div><div class="c-role">CRM</div><span class="c-level" style="background:#b45309">Level 2 – CRM</span></div>
+  </div>
+  <div class="contact-details">
+    <div class="detail-row"><span class="icon">📞</span><a href="tel:6364934864">6364934864</a></div>
+    <div class="detail-row"><span class="icon">✉️</span><a href="mailto:crm@anandahonda.com">crm@anandahonda.com</a></div>
+  </div>
+  <button class="btn-save" style="background:#b45309" onclick="saveContact('BEGIN:VCARD\nVERSION:3.0\nFN:Kavitha\nN:;Kavitha;;;\nTITLE:CRM\nORG:Ananda Honda Service Jigani\nTEL;TYPE=CELL:6364934864\nEMAIL:crm@anandahonda.com\nNOTE:Level 2 – CRM\nEND:VCARD','Kavitha')">
+    <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+    Save Contact – Kavitha
+  </button>
+</div>
+<div class="contact-card">
+  <div class="card-top">
+    <div class="avatar" style="background:#065f46"><span class="lv">3</span><span>Level</span></div>
+    <div class="info"><div class="c-name">Honda Customer Care</div><div class="c-role">Toll Free Number</div><span class="c-level" style="background:#065f46">Level 3 – Customer Care</span></div>
+  </div>
+  <div class="contact-details">
+    <div class="detail-row"><span class="icon">📞</span><a href="tel:9036013735">9036013735</a></div>
+    
+  </div>
+  <button class="btn-save" style="background:#065f46" onclick="saveContact('BEGIN:VCARD\nVERSION:3.0\nFN:Honda Customer Care\nN:;Honda Customer Care;;;\nTITLE:Toll Free Number\nORG:Ananda Honda Service Jigani\nTEL;TYPE=CELL:9036013735\nNOTE:Level 3 – Customer Care\nEND:VCARD','Honda Customer Care')">
+    <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+    Save Contact – Honda Customer Care
+  </button>
+</div>
+<div class="contact-card">
+  <div class="card-top">
+    <div class="avatar" style="background:#1e40af"><span class="lv">4</span><span>Level</span></div>
+    <div class="info"><div class="c-name">Uday</div><div class="c-role">General Manager</div><span class="c-level" style="background:#1e40af">Level 4 – General Manager</span></div>
+  </div>
+  <div class="contact-details">
+    <div class="detail-row"><span class="icon">📞</span><a href="tel:9513377244">9513377244</a></div>
+    <div class="detail-row"><span class="icon">✉️</span><a href="mailto:agmservice@anandahonda.com">agmservice@anandahonda.com</a></div>
+  </div>
+  <button class="btn-save" style="background:#1e40af" onclick="saveContact('BEGIN:VCARD\nVERSION:3.0\nFN:Uday\nN:;Uday;;;\nTITLE:General Manager\nORG:Ananda Honda Service Jigani\nTEL;TYPE=CELL:9513377244\nEMAIL:agmservice@anandahonda.com\nNOTE:Level 4 – General Manager\nEND:VCARD','Uday')">
+    <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+    Save Contact – Uday
+  </button>
+</div>
+<div class="footer-note">
+  📍 Ananda Honda Service, Jigani, Bengaluru<br>
+  Contact Level 1 first and escalate if unresolved within 24 hours.
+</div>
+<script>
+function saveContact(vcard, name) {
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+  if (isIOS) {
+    // iOS Safari: direct vCard URI opens the Add Contact dialog instantly
+    window.location.href = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcard);
+    return;
+  }
+  // Android & others: Web Share API opens native share sheet → user picks Contacts
+  const blob = new Blob([vcard], { type: 'text/vcard' });
+  const file = new File([blob], name + '.vcf', { type: 'text/vcard' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) {
+    navigator.share({ files: [file], title: 'Save ' + name })
+      .catch(function(){});
+    return;
+  }
+  // Fallback for older browsers
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = name + '.vcf';
+  document.body.appendChild(a); a.click();
+  document.body.removeChild(a); URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
